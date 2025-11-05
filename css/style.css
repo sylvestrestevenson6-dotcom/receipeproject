@@ -1,0 +1,64 @@
+p {
+    color: rgb(27, 27, 27);
+    text-transform: capitalize;
+    font-size: 23px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: oblique;
+    color: rgb(48, 15, 238);
+    background-image: url("../img/plent.webp");
+
+
+
+}
+
+body {
+
+    
+    margin-top: 5pt;
+    padding-left: 6%;
+    padding-top: 2%;
+    padding-right: 6%;
+    padding-bottom: 6%;
+    border-color: blue;
+    border-style: dashed;
+    background-image: url("../img/hai.webp");
+    background-position: center;
+   background-size: 50%;
+    background-position: 50%;
+
+
+}
+
+img {
+    border-radius: 60%;
+    max-width: 90%;
+    height: fit-content
+}
+
+
+h1 {
+    background-color: rgb(147, 189, 212);
+    border-style: double;
+    font-style: oblique;
+    color: red;
+    float: unset;
+}
+
+h3 {
+    letter-spacing: 0.2em;
+    font-style: oblique;
+    color: navy
+}
+
+li {
+    font-size: larger;
+
+}
+
+li.square {
+    list-style-type: lower-roman;
+}
+
+ul li.x {
+    list-style-image: url("../img/plent.webp")
+}
